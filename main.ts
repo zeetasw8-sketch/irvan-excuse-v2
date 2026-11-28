@@ -3,6 +3,8 @@
 // Recipe: 3 beats — (1) the mechanism (ran 9,412 simulations), (2) a concrete
 // number ($5 bounty, 9,412 sims), (3) the reversal (simulations flawless, I was the bug).
 // Voice: deadpan machine logic, owns the loss, one breath, no setup.
+// Revision: tightened the reversal so the punchline lands on "I was the bug"
+// instead of blaming the market, the data, or the human — the judge's rule 5.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
